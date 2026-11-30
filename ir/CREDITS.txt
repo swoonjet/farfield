@@ -1,0 +1,14 @@
+Impulse responses used by FarField's spaces cabinet (each trimmed to its first seconds, normalised, and re-encoded as AAC at 32 kHz).
+All from Freesound; the licence of each was read from its page.
+
+forest.m4a       Winter Forest 01, a forest in winter (firecrackers)          greybrother01      CC0        https://freesound.org/people/greybrother01/sounds/463610/
+cave.m4a         niolon_fort_cave, Niolon, France                             allistersandwich   CC BY 4.0  https://freesound.org/people/allistersandwich/sounds/479087/
+fransum.m4a      IR kerk Fransum, Groningen, the Netherlands (clap)           peter1955          CC BY 4.0  https://freesound.org/people/peter1955/sounds/870432/
+notredame.m4a    Notre Dame, New York City                                    pushkin            CC0        https://freesound.org/people/pushkin/sounds/240593/
+tank.m4a         1000 litre wine tank, Red Maple Vineyard, West Park, NY      manysounds         CC0        https://freesound.org/people/manysounds/sounds/560377/
+saintpierre.m4a  Cathedral of Saint-Pierre, Montpellier, France (balloon)     allistersandwich   CC BY 4.0  https://freesound.org/people/allistersandwich/sounds/479080/
+karlskirche.m4a  Karlskirche (St. Charles Church), Vienna, Austria (balloon)  jmuehlhans         CC0        https://freesound.org/people/jmuehlhans/sounds/220752/
+inchindown.m4a   Inchindown oil tanks, Invergordon, Scotland (first 6 s)      acs272             CC BY 4.0  https://freesound.org/people/acs272/sounds/214221/
+
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (these files are changed from the originals: trimmed, faded, normalised, re-encoded)
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
