@@ -1,0 +1,321 @@
+Original space audio recordings provided courtesy of NASA and The University of Iowa. https://space-audio.org/
+These recordings are used under the Creative Commons Attribution 4.0 International licence (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). They were trimmed, transcoded and loudness-levelled for FarField.
+
+injun3-chorus.mp3
+  Title: Dawn chorus from Injun 3
+  Craft: Injun 3
+  Date: 1963
+  Source: https://space.physics.uiowa.edu/space-audio/sounds/EarthChorus/earchor.mp3
+  Page: https://space.physics.uiowa.edu/space-audio/sounds/EarthChorus/EarthChorus.html
+  Edit: Spoken introduction and trailing silence removed.
+
+vap-earthsong-2012-09.mp3
+  Title: Earthsong, the first chorus
+  Craft: Van Allen Probe B
+  Date: 2012-09-05
+  Source: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201209/VanB20120905T03.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201209/VanB20120905T03.html
+
+vap-whistlers-2012-09.mp3
+  Title: A barrage of lightning whistlers
+  Craft: Van Allen Probe A
+  Date: 2012-09-11
+  Source: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201209/RBSPA_BvBu_120911_1800_whistlers.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201209/RBSPA_BvBu_120911_1800_whistlers.html
+
+vap-chorus-2012-10.mp3
+  Title: Chorus that falls, then rises
+  Craft: Van Allen Probe B
+  Date: 2012-10-26
+  Source: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201210/VanB20121026T2007.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201210/VanB20121026T2007.html
+
+vap-chorus-2013-01.mp3
+  Title: Chorus with falling hooks
+  Craft: Van Allen Probe B
+  Date: 2013-01-26
+  Source: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201301/VanB20130126T0948.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201301/VanB20130126T0948.html
+
+vap-triggered-2013-06.mp3
+  Title: Whistlers trigger rising tones
+  Craft: Van Allen Probe A
+  Date: 2013-06-13
+  Source: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201306/VanA-2013-06-13-084455-084531.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201306/VanA-2013-06-13-084455-084531.html
+
+vap-giraffes-2013-10.mp3
+  Title: Giraffes in space
+  Craft: Van Allen Probe B
+  Date: 2013-10-09
+  Source: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201310/VanB-2013-10-09-183755-183826.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201310/VanB-2013-10-09-183755-183826.html
+
+vap-spooky-whistlers-2013-10.mp3
+  Title: Spooky whistlers
+  Craft: Van Allen Probe B
+  Date: 2013-10-23
+  Source: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201310/VanB-2013-10-23-0000.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201310/VanB-2013-10-23-0000.html
+
+vap-proton-whistlers-2014-01.mp3
+  Title: Proton whistlers
+  Craft: Van Allen Probe A
+  Date: 2014-01-13
+  Source: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201401/VanA-2014-01-13_074404200-074408000.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201401/VanA-2014-01-13_074404200-074408000.html
+
+vap-spring-chorus-2014-03.mp3
+  Title: Springtime chorus
+  Craft: Van Allen Probe A
+  Date: 2014-03-02
+  Source: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201403/VanA-2014-03-02_064011-064348.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201403/VanA-2014-03-02_064011-064348.html
+
+vap-exotic-chorus-2014-03.mp3
+  Title: Exotic chorus
+  Craft: Van Allen Probe B
+  Date: 2014-03-13
+  Source: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201403/VanB-2014-03-13_0804-0836.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201403/VanB-2014-03-13_081719-081726.html
+
+vap-twisted-chorus-2014-04.mp3
+  Title: Twisted chorus
+  Craft: Van Allen Probe B
+  Date: 2014-04-05
+  Source: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201404/VanB-2014-04-05_162928-162941.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201404/VanB-2014-04-05_162928-162941.html
+
+vap-whistler-wars-2015-04.mp3
+  Title: Whistler wars
+  Craft: Van Allen Probe A
+  Date: 2015-04-30
+  Source: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201504/VanA-2015-04-30_0834-0842.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201504/VanA-2015-04-30_0834-0842.html
+
+vap-wild-whistlers-2016-09.mp3
+  Title: Wild whistlers
+  Craft: Van Allen Probe B
+  Date: 2016-09-20
+  Source: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201609/VanB-2016-09-20_2350.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201609/VanB-2016-09-20_2350.html
+
+vap-may-fourth-2019-04.mp3
+  Title: Whistlers and proton whistlers
+  Craft: Van Allen Probe A
+  Date: 2019-04-30
+  Source: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/201904/VanA-2019-04-30-0054.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/rbsp/audio/
+
+de-saucers.mp3
+  Title: Saucers
+  Craft: Dynamics Explorer
+  Date: 1984
+  Source: https://space.physics.uiowa.edu/~dag/8402916.wav
+  Page: https://space.physics.uiowa.edu/~dag/sounds2.html
+
+cluster-akr-2002-07.mp3
+  Title: Auroral radio in stereo
+  Craft: Cluster 3 + 4
+  Date: 2002-07-10
+  Source: https://space.physics.uiowa.edu/space-audio/sounds/ClusterAKR/akrstereo34.mp3
+  Page: https://space.physics.uiowa.edu/space-audio/sounds/ClusterAKR/ClusterAKR.html
+
+injun3-whistlers.mp3
+  Title: Whistlers from Injun 3
+  Craft: Injun 3
+  Date: 1963
+  Source: https://space.physics.uiowa.edu/space-audio/sounds/EarthWhistlers/ewhist.mp3
+  Page: https://space.physics.uiowa.edu/space-audio/sounds/EarthWhistlers/EarthWhistlers.html
+  Edit: Spoken introduction and trailing silence removed.
+
+injun3-proton-whistlers.mp3
+  Title: Proton whistlers from Injun 3
+  Craft: Injun 3
+  Date: 1963
+  Source: https://space.physics.uiowa.edu/space-audio/sounds/ProtonWhistlers/epwhist.mp3
+  Page: https://space.physics.uiowa.edu/space-audio/sounds/ProtonWhistlers/ProtonWhistlers.html
+  Edit: Spoken introduction and trailing silence removed.
+
+cluster-nose-whistler-2001-02.mp3
+  Title: A nose whistler in stereo
+  Craft: Cluster 3 + 4
+  Date: 2001-02-04
+  Source: http://www-pw.physics.uiowa.edu/plasma-wave/istp/cluster/sounds/whistler.wav
+  Page: https://space.physics.uiowa.edu/~dag/sounds2.html
+
+cluster-chorus-2001-07.mp3
+  Title: Chorus from Cluster 2
+  Craft: Cluster 2
+  Date: 2001-07-09
+  Source: https://space.physics.uiowa.edu/~dag/chorus.wav
+  Page: https://space.physics.uiowa.edu/~dag/sounds2.html
+
+v1-ion-acoustic-1979-02.mp3
+  Title: Ion acoustic waves upstream
+  Craft: Voyager 1
+  Date: 1979-02-20
+  Source: https://space.physics.uiowa.edu/space-audio/sounds/JupiterIonAcoustic/jovupiac.mp3
+  Page: https://space.physics.uiowa.edu/space-audio/sounds/JupiterIonAcoustic/JovianIonAcoustic.html
+  Edit: Spoken introduction removed.
+
+v1-bow-shock-1979-03.mp3
+  Title: Crossing Jupiter's bow shock
+  Craft: Voyager 1
+  Date: 1979-03-01
+  Source: https://space.physics.uiowa.edu/space-audio/sounds/JupiterBowShock/jovbow.mp3
+  Page: https://space.physics.uiowa.edu/space-audio/sounds/JupiterBowShock/JovianBowShock.html
+  Edit: Spoken introduction removed.
+
+v1-jupiter-0600-1979-03.mp3
+  Title: Flyby day, from 06:00 UTC
+  Craft: Voyager 1
+  Date: 1979-03-05
+  Source: https://space.physics.uiowa.edu/voyager/V1PWS_Jupiter_1979-03-05T0000-2359.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/voyager/v1pws_jupiter_flyby.html
+  Edit: About 4 minutes cut from the complete day of 5 March 1979, starting at 06:00 UTC.
+
+v1-jupiter-1200-1979-03.mp3
+  Title: Closest approach, from 12:00 UTC
+  Craft: Voyager 1
+  Date: 1979-03-05
+  Source: https://space.physics.uiowa.edu/voyager/V1PWS_Jupiter_1979-03-05T0000-2359.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/voyager/v1pws_jupiter_flyby.html
+  Edit: About 4 minutes cut from the complete day of 5 March 1979, starting at 12:00 UTC.
+
+v1-whistlers-1979-03.mp3
+  Title: Lightning whistlers at Jupiter
+  Craft: Voyager 1
+  Date: 1979-03-05
+  Source: https://space.physics.uiowa.edu/space-audio/sounds/JupiterWhistlers/jwhist.mp3
+  Page: https://space.physics.uiowa.edu/space-audio/sounds/JupiterWhistlers/JovianWhistlers.html
+  Edit: Spoken introduction and trailing silence removed.
+
+v1-chorus-1979-03.mp3
+  Title: Jupiter's chorus
+  Craft: Voyager 1
+  Date: 1979-03-05
+  Source: https://space.physics.uiowa.edu/space-audio/sounds/JupiterChorus/jov-chor.mp3
+  Page: https://space.physics.uiowa.edu/space-audio/sounds/JupiterChorus/JovianChorus.html
+  Edit: Spoken introduction and trailing silence removed.
+
+v2-arrival-1979-07.mp3
+  Title: Arriving at the bow shock
+  Craft: Voyager 2
+  Date: 1979-07-02
+  Source: http://www-pw.physics.uiowa.edu/voyager/V2PWS_Jupiter_1979-07-02T1556-1645.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/voyager/v2pws_jupiter_arrival.html
+  Edit: Minutes 10:00 to 14:00 of the 27-minute recording.
+
+v2-cyclotron-1979-07.mp3
+  Title: Electron cyclotron tones
+  Craft: Voyager 2
+  Date: 1979-07-05
+  Source: https://space.physics.uiowa.edu/space-audio/sounds/JupiterFce/jcyclo.mp3
+  Page: https://space.physics.uiowa.edu/space-audio/sounds/JupiterFce/JovianFce.html
+  Edit: Spoken introduction and trailing silence removed.
+
+juno-bow-shock-2016-06.mp3
+  Title: Juno meets the bow shock
+  Craft: Juno
+  Date: 2016-06-24
+  Source: https://space.physics.uiowa.edu/plasma-wave/juno/audio/201606/jno-bshock-16-176-0700-0900-blk.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/juno/audio/201606/jno-bshock-16-176-0700-0900-blk.html
+
+juno-magnetopause-2016-06.mp3
+  Title: Into Jupiter's magnetic field
+  Craft: Juno
+  Date: 2016-06-25
+  Source: https://space.physics.uiowa.edu/plasma-wave/juno/audio/201606/jno-mpause-16-177.mp3
+  Page: https://space.physics.uiowa.edu/plasma-wave/juno/audio/201606/jno-mpause-16-177-blk.html
+
+juno-auroras-2016-08.mp3
+  Title: Radio from Jupiter's auroras
+  Craft: Juno
+  Date: 2016-08-27
+  Source: https://space.physics.uiowa.edu/plasma-wave/juno/audio/201608/jno-bkom-16-240.wav
+  Page: https://space.physics.uiowa.edu/plasma-wave/juno/audio/201608/jno-bKOM-16-240.html
+
+juno-tones-2017-02.mp3
+  Title: Musical tones in the ionosphere
+  Craft: Juno
+  Date: 2017-02-02
+  Source: https://space.physics.uiowa.edu/plasma-wave/juno/audio/201702/jno-PJ4-Elo-17-033-1248-1250-slow.wav
+  Page: https://space.physics.uiowa.edu/plasma-wave/juno/audio/201702/jno-PJ4-nearEQ-plasmafreq-17-033-1246-1250-blk.html
+
+juno-europa-2022-09.mp3
+  Title: Passing Europa
+  Craft: Juno
+  Date: 2022-09-29
+  Source: https://space.physics.uiowa.edu/plasma-wave/juno/audio/202209/jno-E45-LFRH-22-272-0836-1006-1st-try-Matlab-modified.wav
+  Page: https://space.physics.uiowa.edu/plasma-wave/juno/audio/202209/jno-E45-LFRH-Europa-fuh-22-272-0836-1006-blk.html
+
+cassini-solar-burst-2003-10.mp3
+  Title: A solar flare's radio burst
+  Craft: Cassini
+  Date: 2003-10-28
+  Source: https://space.physics.uiowa.edu/space-audio/t2003_301_11.wav
+  Page: https://space.physics.uiowa.edu/space-audio/typeIII.html
+
+cassini-skr-2003-11.mp3
+  Title: Saturn's auroral radio
+  Craft: Cassini
+  Date: 2003-11-20
+  Source: https://space.physics.uiowa.edu/space-audio/cassini/SKR1/SKR-03-324.wav
+  Page: https://space.physics.uiowa.edu/space-audio/cassini/SKR1/
+
+cassini-rotation-2004-06.mp3
+  Title: One second per Saturn day
+  Craft: Cassini
+  Date: 2004-06
+  Source: https://space.physics.uiowa.edu/space-audio/cassini/sat-rotation/sat-rotation-04-154-159.wav
+  Page: https://space.physics.uiowa.edu/space-audio/cassini/sat-rotation/
+
+cassini-bow-shock-2004-06.mp3
+  Title: Cassini meets Saturn's bow shock
+  Craft: Cassini
+  Date: 2004-06-27
+  Source: https://space.physics.uiowa.edu/space-audio/cassini/bow-shock/t2004_179_oneshock.wav
+  Page: https://space.physics.uiowa.edu/space-audio/cassini/bow-shock/
+
+cassini-ring-plane-2004-07.mp3
+  Title: Ring dust striking Cassini
+  Craft: Cassini
+  Date: 2004-07-01
+  Source: https://space.physics.uiowa.edu/space-audio/cassini/ring-plane/download/second_rpxing_8_sh.wav
+  Page: https://space.physics.uiowa.edu/space-audio/cassini/ring-plane/
+
+cassini-skr-tones-2004-07.mp3
+  Title: Rising tones in Saturn's radio
+  Craft: Cassini
+  Date: 2004-07-25
+  Source: https://space.physics.uiowa.edu/space-audio/cassini/SKR2/casskrtrig04207a.wav
+  Page: https://space.physics.uiowa.edu/space-audio/cassini/SKR2/
+
+cassini-lightning-2006-01.mp3
+  Title: A thunderstorm on Saturn
+  Craft: Cassini
+  Date: 2006-01-23
+  Source: https://space.physics.uiowa.edu/space-audio/cassini/cas-sed-06-023-2hr/cas-sed-06-023-twohour.wav
+  Page: https://space.physics.uiowa.edu/space-audio/cassini/cas-sed-06-023-2hr/
+
+cassini-big-empty-2017-04.mp3
+  Title: The big empty under the rings
+  Craft: Cassini
+  Date: 2017-04-26
+  Source: https://space.physics.uiowa.edu/space-audio/cassini/rev271rpx/cas-Rev271-RPXNG-10kHz-17-116-085820-0901.wav
+  Page: https://space.physics.uiowa.edu/space-audio/cassini/rev271rpx/
+
+v1-heliopause-radio-2003.mp3
+  Title: Radio from the heliopause
+  Craft: Voyager 1
+  Date: 2003
+  Source: https://space.physics.uiowa.edu/space-audio/vger8204-darker-3.wav
+  Page: https://space.physics.uiowa.edu/space-audio/vgr-helio.html
+
+v1-termination-shock-2004-12.mp3
+  Title: Before the termination shock
+  Craft: Voyager 1
+  Date: 2004-12-15
+  Source: https://space.physics.uiowa.edu/space-audio/voyager/termination-shock/vgertermshock4.wav
+  Page: https://space.physics.uiowa.edu/space-audio/voyager/termination-shock/
